@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+<title>Counter</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="counter-container">
+<h1 id="counter-display">0</h1>
+<button id="decrement-btn">Decrease</button>
+<button id="increment-btn">Increase</button>
+<button id="reset-btn">Reset</button>
+</div>
+<script src="script.js"></script>
+<script>
+const counterDisplay = document.getElementById('counter-display');
+const decrementBtn = document.getElementById('decrement-btn');
+const incrementBtn = document.getElementById('increment-btn');
+const resetBtn = document.getElementById('reset-btn');
+let count = 0;
+function updateDisplay() {
+counterDisplay.textContent = count;
+}
+decrementBtn.addEventListener('click', () => {
+count--;
+updateDisplay();
+});
+incrementBtn.addEventListener('click', () => {
+count++;
+updateDisplay();
+});
+resetBtn.addEventListener('click', () => {
+count = 0;
+ updateDisplay();
+});
+updateDisplay();
+</script>
+</body>
+</html>

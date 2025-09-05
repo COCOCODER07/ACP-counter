@@ -1,0 +1,16 @@
+.counter-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#counter-display {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    margin: 5px;
+    cursor: pointer;
+}
